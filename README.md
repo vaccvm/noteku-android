@@ -17,4 +17,4 @@ A lightweight Android notes app that stores notes locally on the device.
 ## Build APK
 GitHub Actions builds a debug APK whenever code is pushed to `main`, and can also be started manually from the Actions tab.
 
-Download the artifact named `noteku-debug-apk` from a successful workflow run.
+Download the artifact named `noteku-debug-apk` from a successful workflow run. The workflow uses the Android SDK already provisioned on the GitHub-hosted runner and installs the required API 35 packages.

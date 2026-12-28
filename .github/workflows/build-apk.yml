@@ -19,8 +19,8 @@ jobs:
 
       - name: Verify launcher icon resources
         run: |
-          test -s app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
-          test -s app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
+          test -s app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+          test -s app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png
           grep -q 'android:icon="@mipmap/ic_launcher"' app/src/main/AndroidManifest.xml
 
       - name: Set up Java 17
